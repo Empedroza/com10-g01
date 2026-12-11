@@ -1,0 +1,95 @@
+sudo bash /usr/local/sbin/auditoria.sh; sudo tail -n 30 /var/log/auditoria.log 
+
+/usr/bin/passwd 
+
+/usr/bin/fusermount3 
+
+/usr/bin/chsh 
+
+/usr/bin/umount 
+
+/usr/bin/su 
+
+/usr/bin/sudo 
+
+/usr/bin/chfn 
+
+/usr/bin/mount 
+
+/usr/bin/newgrp 
+
+/usr/bin/gpasswd 
+
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper 
+
+/usr/lib/polkit-1/polkit-agent-helper-1 
+
+/usr/lib/openssh/ssh-keysign 
+
+root 
+
+sudo:x:27:administrador,admin 
+
+# 
+
+# The default /etc/sudoers file created on installation of the 
+
+# sudo  package now includes the directive: 
+
+# 
+
+#       @includedir /etc/sudoers.d 
+
+# 
+
+# This will cause sudo to read and parse any files in the /etc/sudoers.d 
+
+# directory that do not end in '~' or contain a '.' character, if it 
+
+# exists. It is not an error if the directory does not exist. 
+
+# 
+
+# Note also, that because sudoers contents can vary widely, no attempt is 
+
+# made to add this directive to existing sudoers files on upgrade.  Feel free 
+
+# to add the above directive to the end of your /etc/sudoers file to enable 
+
+# this functionality for existing installations if you wish! 
+
+# Sudo versions older than 1.9.1 will only support the old syntax 
+
+# #includedir. That means that the sudo versions in Debian bullseye (11) 
+
+# and later will happily accept both @includedir and #includedir. 
+
+# 
+
+# Finally, please note that using the visudo command is the recommended way 
+
+# to update sudoers content, since it protects against many failure modes. 
+
+# See the man page for visudo and sudoers for more information. 
+
+# 
+
+sudo: unknown user usuario 
+
+passwd: user 'usuario' does not exist 
+
+chage: user 'usuario' does not exist in /etc/passwd 
+
+total 8 
+
+-rw-r--r-- 1 root root 201 abr  8  2024 e2scrub_all 
+
+-rw-r--r-- 1 root root 396 feb 10  2026 sysstat 
+
+no crontab for root 
+
+permitrootlogin no 
+
+passwordauthentication no 
+
+===== vie 11 dic 2026 02:30:52 UTC · com10-g01 ===== 
