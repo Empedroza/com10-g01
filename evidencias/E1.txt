@@ -1,0 +1,61 @@
+administrador@com10-g01:~$ whoami; hostname; TZ=America/Bogota date 
+
+administrador 
+
+com10-g01 
+
+jue 10 dic 2026 17:39:13 -05 
+
+administrador@com10-g01:~$ hostnamectl; uptime; df -hT 
+
+Static hostname: com10-g01 
+
+       Icon name: computer-vm 
+
+         Chassis: vm 🖴 
+
+      Machine ID: 965b26b0d38642c0b17d07e0768bd9fd 
+
+         Boot ID: 09ce49abfb02404baed875abe1eccd24 
+
+  Virtualization: oracle 
+
+Operating System: Ubuntu 24.04.4 LTS 
+
+          Kernel: Linux 6.8.0-147-generic 
+
+    Architecture: x86-64 
+
+Hardware Vendor: innotek GmbH 
+
+  Hardware Model: VirtualBox 
+
+Firmware Version: VirtualBox 
+
+   Firmware Date: Fri 2006-12-01 
+
+    Firmware Age: 20y 1w 2d 
+
+22:39:21 up 15 min,  2 users,  load average: 0,04, 0,05, 0,00 
+
+Filesystem     Type      Size  Used Avail Use% Mounted on 
+
+tmpfs              381M  4,2M  376M   2% /run 
+
+efivarfs        256K   51K  201K  21% /sys/firmware/efi/efivars 
+
+/dev/sda4      ext4      5,9G  3,2G  2,4G  58% / 
+
+tmpfs              1,9G     0  1,9G   0% /dev/shm 
+
+tmpfs              5,0M     0  5,0M   0% /run/lock 
+
+/dev/sdb1      ext4      118G   24K  112G   1% /srv/respaldos 
+
+/dev/sda2      ext4      974M  105M  802M  12% /boot 
+
+/dev/sda5      ext4       49G  5,6G   41G  12% /srv/datos 
+
+/dev/sda1      vfat      1,1G  6,2M  1,1G   1% /boot/efi 
+
+tmpfs              381M   12K  381M   1% /run/user/1000
