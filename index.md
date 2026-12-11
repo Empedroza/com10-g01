@@ -10,7 +10,7 @@ Su objetivo es documentar los procedimientos realizados, los comandos utilizados
 ## 2. Información del servidor
 
 - **Nombre del servidor:** COM10-G01
-- **Sistema operativo:** Ubuntu 26.06
+- **Sistema operativo:** Ubuntu 24.06
 - **Usuario administrador:** administrador
 - **Directorio de datos:** `/srv/datos`
 - **Directorio de respaldos:** `/srv/respaldos`
