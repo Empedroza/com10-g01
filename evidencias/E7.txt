@@ -1,0 +1,51 @@
+root@com10-g01:~# whoami; hostname; TZ=America/Bogota date 
+
+root 
+
+com10-g01 
+
+jue 10 dic 2026 22:31:31 -05 
+
+root@com10-g01:~# sudo bash /usr/local/sbin/respaldo.sh; ls -lh /srv/respaldos; sudo mkdir -p /tmp/restaurar; sudo tar --acls -xzpf /srv/respaldos/respaldo-20261211_032950.tar.gz -C /tmp/restaurar; sudo diff -r /srv/datos /tmp/restaurar/srv/datos; getfacl -p /tmp/restaurar/srv/datos/docentes 
+
+Respaldo completado: /srv/respaldos/respaldo-20261211_033134.tar.gz 
+
+total 32K 
+
+drwx------  2 root root       16K oct 16 21:26 lost+found 
+
+-rw-rw----+ 1 root respaldos 1,5K dic 11 03:29 respaldo-20261211_032937.tar.gz 
+
+-rw-rw----+ 1 root respaldos 1,5K dic 11 03:29 respaldo-20261211_032950.tar.gz 
+
+-rw-rw----+ 1 root respaldos 1,5K dic 11 03:31 respaldo-20261211_033105.tar.gz 
+
+-rw-rw----+ 1 root respaldos 1,5K dic 11 03:31 respaldo-20261211_033134.tar.gz 
+
+# file: /tmp/restaurar/srv/datos/docentes 
+
+# owner: root 
+
+# group: docentes 
+
+# flags: -s- 
+
+user::rwx 
+
+group::rwx 
+
+group:docentes:rwx 
+
+mask::rwx 
+
+other::--- 
+
+default:user::rwx 
+
+default:group::rwx 
+
+default:group:docentes:rwx 
+
+default:mask::rwx 
+
+default:other::--- 
