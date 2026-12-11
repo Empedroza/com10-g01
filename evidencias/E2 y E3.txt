@@ -1,0 +1,141 @@
+administrador@com10-g01:~$ whoami; hostname; TZ=America/Bogota date 
+
+administrador 
+
+com10-g01 
+
+jue 10 dic 2026 21:01:17 -05 
+
+administrador@com10-g01:~$ getent group docentes ; id est01 
+
+docentes:x:1002: 
+
+uid=1001(est01) gid=1022(pareja01) groups=1022(pareja01),1001(estudiantes),1020(parejas) 
+
+administrador@com10-g01:~$ getent group docentes ; id docente 
+
+docentes:x:1002: 
+
+uid=1031(docente) gid=1002(docentes) groups=1002(docentes) 
+
+administrador@com10-g01:~$ getent group parejas id pareja04 
+
+parejas:x:1020:est01,est02,est03,est04,est05,est06,est07,est08,est09,est10,est11,est12,est13,est14,est15,est16,est17,est18,est19,est20,est21,est22,est23,est24,est25,est26,est27,est28,est29,est30 
+
+pareja04:x:1008:est07,est08 
+
+administrador@com10-g01:~$ getent group respaldos 
+
+respaldos:x:1021: 
+
+administrador@com10-g01:~$ sudo .^?-i 
+
+[sudo] password for administrador: 
+
+sudo: a password is required 
+
+administrador@com10-g01:~$ sudo -i 
+
+[sudo] password for administrador: 
+
+root@com10-g01:~# ls -ld /srv/datos/*; getfacl -p /srv/datos/estudiantes; getfacl -p /srv/datos/docentes; getfacl -p /srv/datos/respaldos; getfacl -p /srv/datos/parejas 
+
+  
+
+drwxrws---+  2 root docentes     4096 dic 11 00:48 /srv/datos/docentes 
+
+drwxrws---+  2 root estudiantes  4096 dic 11 00:48 /srv/datos/estudiantes 
+
+drwx------   2 root        16384 oct 16 21:25 /srv/datos/lost+found 
+
+drwxrws---+ 17 root parejas      4096 dic 11 01:22 /srv/datos/parejas 
+
+# file: /srv/datos/estudiantes 
+
+# owner: root 
+
+# group: estudiantes 
+
+# flags: -s- 
+
+user::rwx 
+
+group::rwx 
+
+group:estudiantes:rwx 
+
+mask::rwx 
+
+other::--- 
+
+default:user::rwx 
+
+default:group::rwx 
+
+default:group:estudiantes:rwx 
+
+default:mask::rwx 
+
+default:other::--- 
+
+  
+
+# file: /srv/datos/docentes 
+
+# owner: root 
+
+# group: docentes 
+
+# flags: -s- 
+
+user::rwx 
+
+group::rwx 
+
+group:docentes:rwx 
+
+mask::rwx 
+
+other::--- 
+
+default:user::rwx 
+
+default:group::rwx 
+
+default:group:docentes:rwx 
+
+default:mask::rwx 
+
+default:other::--- 
+
+  
+
+getfacl: /srv/datos/respaldos: No such file or directory 
+
+# file: /srv/datos/parejas 
+
+# owner: root 
+
+# group: parejas 
+
+# flags: -s- 
+
+user::rwx 
+
+group::rwx 
+
+group:parejas:rwx 
+
+mask::rwx 
+
+other::--- 
+
+default:user::rwx 
+
+default:group::rwx 
+
+default:group:parejas:rwx 
+
+default:mask::rwx 
+
+default:other::---
