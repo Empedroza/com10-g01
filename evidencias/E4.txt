@@ -1,0 +1,31 @@
+administrador@com10-g01:~$ whoami; hostname; TZ=America/Bogota date 
+
+administrador 
+
+com10-g01 
+
+jue 10 dic 2026 21:26:18 -05 
+
+administrador@com10-g01:~$ getent group sudo; sudo -l -U est25; sudo sshd -T | grep -Ei 'permitrootlogin|passwordauthentication'; sudo chage -l est25 
+
+sudo:x:27:administrador,admin 
+
+User est25 is not allowed to run sudo on com10-g01. 
+
+permitrootlogin no 
+
+passwordauthentication no 
+
+Last password change                                    : oct 16, 2026 
+
+Password expires                                        : ene 14, 2027 
+
+Password inactive                                       : never 
+
+Account expires                                         : never 
+
+Minimum number of days between password change          : 1 
+
+Maximum number of days between password change          : 90 
+
+Number of days of warning before password expires       : 7 
